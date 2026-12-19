@@ -20,6 +20,6 @@
         "mongodb": "^6.13.1"
     },
     "devDependencies": {
-        "eslint": "^8.57.1"
+        "eslint": "^10.17.0"
     }
 }
