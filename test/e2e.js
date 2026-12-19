@@ -46,10 +46,9 @@ async function verify(expected) {
   const client = new MongoClient(MONGO);
   await client.connect();
   const col = client.db().collection(COLL);
-  let n = 0;
   // estimatedDocumentCount is O(1) — safe to poll while the bridge drains.
   for (let tries = 0; tries < 120; tries += 1) {
-    n = await col.estimatedDocumentCount();
+    const n = await col.estimatedDocumentCount();
     if (n >= expected) {
       break;
     }

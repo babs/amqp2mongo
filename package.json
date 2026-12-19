@@ -17,9 +17,11 @@
         "amqplib": "^0.10.5",
         "console-stamp": "^0.2.7",
         "dotenv": "^16.4.7",
-        "mongodb": "^6.13.1"
+        "mongodb": "^7.10.1"
     },
     "devDependencies": {
-        "eslint": "^8.57.1"
+        "@eslint/js": "^10.0.1",
+        "eslint": "^10.17.0",
+        "globals": "^17.15.0"
     }
 }
